@@ -43,7 +43,7 @@ export const config = {
     fullName: 'Sanjana J',
     qualification: 'B.Tech',
     hostLines: [],
-    guestLines: [['Daughter of Smt. Soujanya &', 'Sri Chandrashekar Jonnagadla']],
+    guestLines: [['Daughter of Smt. Soujanya &', 'Sri Chandra Sekhar Jonnagadla']],
   },
 
   sides: {
@@ -54,7 +54,7 @@ export const config = {
       phones: ['9844182938', '7019590562'],
     },
     bride: {
-      hosts: 'Smt. Soujanya & Sri Chandrashekar Jonnagadla',
+      hosts: 'Smt. Soujanya & Sri Chandra Sekhar Jonnagadla',
       child: 'daughter',
       address: [],
       phones: ['9844182938', '7019590562'],
