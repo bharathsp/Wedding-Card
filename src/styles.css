@@ -583,8 +583,9 @@ a {
 
 .name .ch {
   display: inline-block;
-  padding: 0.08em 0.12em 0.16em;
-  margin: 0 -0.12em;
+  /* Script swashes overflow the glyph box; the gradient only paints inside the padding box. */
+  padding: 0.15em 0.3em 0.45em;
+  margin: -0.15em -0.3em -0.45em;
   color: transparent;
   background: linear-gradient(180deg, #fff6d8 0%, #f0cf7a 40%, #b8862f 72%, #f6dfa0 100%);
   -webkit-background-clip: text;
